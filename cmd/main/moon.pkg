@@ -1,0 +1,5 @@
+// import {
+//   "Rainy101112/mbt86" @lib,
+// }
+
+pkgtype(kind: "executable")
